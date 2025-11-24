@@ -1,0 +1,11 @@
+POST http://localhost:3003/api/blogs
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkFsZ3JhZDA4IiwiaWQiOiI2OTIwYjhmM2I4NmMzMTczMTAxZWI1YTkiLCJpYXQiOjE3NjM3Nzg0NDIsImV4cCI6MTc2Mzc4MjA0Mn0.veMu0p4QHJiwvH1OSqtx408dOLzJZ94n4plqVwI18xQ
+
+{
+    "title": "Canonical",
+    "author": "Edsger W. Dijkstra",
+    "url": "http://www.cs.utexas.edu/~EWD/transcriptions/EWD08xx/EWD808.html",
+    "likes": 12,
+    "userId": "6920b8f3b86c3173101eb5a9"
+}
